@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shopping Store</title>
+</head>
+<body>
+
+/* Home Page CSS */
+
+/* Whole Page */
+body {
+    font-family: Arial;
+    background-color: FloralWhite;
+    color: Maroon;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: MistyRose;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 35px;
+    color: Maroon;
+}
+
+.tagline {
+    color: Brown;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: Maroon;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: White;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: Pink;
+}
+
+/* Main Image Section */
+.hero{
+    background-image: url("https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=1600");
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    padding: 30px;
+}
+
+/* Text Box */
+.hero-text {
+    background-color: White;
+    width: 400px;
+    padding: 20px;
+}
+
+.hero-text h2 {
+    color: Maroon;
+    font-size: 30px;
+}
+
+/* Shop Button */
+.shop-btn {
+    background-color: Maroon;
+    color: White;
+    padding: 10px;
+    text-decoration: none;
+}
+
+.shop-btn:hover {
+    background-color: Brown;
+}
+
+/* Features */
+.features {
+    background-color: Bisque;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Product Heading */
+.section-title {
+    text-align: center;
+    color: Maroon;
+    font-size: 28px;
+}
+
+/* Products */
+.products {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Product Card */
+.card {
+    background-color: White;
+    width: 250px;
+    padding: 15px;
+    margin: 15px;
+    display: inline-block;
+    text-align: center;
+    border: 1px solid Tan;
+}
+
+/* Product Image */
+.card img {
+    width: 100%;
+    height: 180px;
+}
+
+/* Product Name */
+.card h3 {
+    color: Maroon;
+}
+
+/* Product Description */
+.card p {
+    color: Brown;
+}
+
+/* Footer */
+footer {
+    background-color: Maroon;
+    color: White;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* About Us CSS */
+
+body {
+    font-family: Arial;
+    background-color: FloralWhite;
+    color: Maroon;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: MistyRose;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+.tagline {
+    color: Brown;
+}
+
+/* Navigation */
+nav {
+    background-color: Maroon;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: White;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: Pink;
+}
+
+/* About Content */
+.page-content {
+    background-color: White;
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.page-content h2 {
+    color: Maroon;
+}
+
+.page-content p {
+    font-size: 16px;
+}
+
+/* Footer */
+footer {
+    background-color: Maroon;
+    color: White;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Products Section */
+
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px;
+    background-color: FloralWhite;
+}
+
+/* Product Card */
+
+.card {
+    width: 250px;
+    background-color: MistyRose;
+    text-align: center;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px LightGray;
+}
+
+/* Product Images */
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Clickable Image */
+
+.card a {
+    display: block;
+    cursor: pointer;
+}
+
+/* Product Heading */
+
+.card h3 {
+    color: Maroon;
+    margin-top: 12px;
+    font-size: 21px;
+}
+
+/* Product Description */
+
+.card p {
+    color: Brown;
+    margin-top: 8px;
+}
+
+/* Hover Effect */
+
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+    background-color: Bisque;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 600px) {
+
+    .products {
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .card {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .card img {
+        height: 200px;
+    }
+}
+
+/* Footer */
+footer {
+    background-color: Maroon;
+    color: White;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Registration Page CSS */
+
+body {
+    font-family: Arial;
+    background-color: FloralWhite;
+    color: Maroon;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: MistyRose;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+.tagline {
+    color: Brown;
+}
+
+/* Navigation */
+nav {
+    background-color: Maroon;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: White;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: Pink;
+}
+
+/* Registration Form */
+.register-form {
+    background-color: White;
+    width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Labels */
+.register-form label {
+    display: block;
+    margin-top: 15px;
+}
+
+/* Input Fields */
+.register-form input,
+.register-form select,
+.register-form textarea {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid Tan;
+}
+
+/* Button */
+.register-form button {
+    background-color: Maroon;
+    color: White;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border: none;
+}
+
+.register-form button:hover {
+    background-color: Brown;
+}
+
+/* Footer */
+footer {
+    background-color: Maroon;
+    color: White;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Contact Us CSS */
+
+body {
+    font-family: Arial;
+    background-color: FloralWhite;
+    color: Maroon;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background-color: MistyRose;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+.tagline {
+    color: Brown;
+}
+
+/* Navigation */
+nav {
+    background-color: Maroon;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: White;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: Pink;
+}
+
+/* Contact Content */
+.page-content {
+    background-color: White;
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.page-content h2 {
+    color: Maroon;
+}
+
+/* Contact Form */
+.register-form {
+    width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: White;
+}
+
+/* Labels */
+.register-form label {
+    display: block;
+    margin-top: 15px;
+}
+
+/* Input Fields */
+.register-form input,
+.register-form select,
+.register-form textarea {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid Tan;
+}
+
+/* Button */
+.register-form button {
+    background-color: Maroon;
+    color: White;
+    padding: 10px 20px;
+    margin-top: 15px;
+    border: none;
+}
+
+.register-form button:hover {
+    background-color: Brown;
+}
+
+/* Footer */
+footer {
+    background-color: Maroon;
+    color: White;
+    text-align: center;
+    padding: 20px;
+}
+/* Responsive Design for All Pages */
+
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .hero {
+        height: auto;
+        padding: 15px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .features {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        width: 90%;
+        margin: 10px auto;
+    }
+
+    .card img {
+        height: 180px;
+    }
+
+    .page-content {
+        width: 90%;
+    }
+
+    .register-form {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    .register-form input,
+    .register-form select,
+    .register-form textarea {
+        width: 95%;
+    }
+}
+
+/* Product Details Page */
+
+.details {
+    text-align: center;
+    padding: 30px;
+    background-color: FloralWhite;
+    color: Maroon;
+}
+
+.details img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.details button {
+    background-color: Maroon;
+    color: White;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.details button:hover {
+    background-color: Brown;
+}
+
+</body>
+</html>

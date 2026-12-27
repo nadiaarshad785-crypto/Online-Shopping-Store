@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Details</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+    <header>
+        <h1>Elegance Shopping Store</h1>
+        <p>Your Style, Our Passion!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+    </nav>
+
+    <section class="details">
+        <h2>Product Details</h2>
+
+        <img id="product-image" src="" alt="Product">
+
+        <h3 id="product-name"></h3>
+        <p id="product-description"></p>
+        <h3 id="product-price"></h3>
+
+        <button onclick="alert('Thank you for shopping with us!')">
+            Buy Now
+        </button>
+    </section>
+
+    <script>
+        const products = {
+            perfume: {
+                name: "Perfumes",
+                description: "Beautiful and refreshing fragrances.",
+                price: "Price: Rs. 2500",
+                image: "https://images.unsplash.com/photo-1541643600914-78b084683601?w=500"
+            },
+            watch: {
+                name: "Watches",
+                description: "Elegant and stylish watches.",
+                price: "Price: Rs. 3000",
+                image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+            },
+            handbag: {
+                name: "Handbags",
+                description: "Beautiful fashion handbags.",
+                price: "Price: Rs. 3500",
+                image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500"
+            },
+            shoes: {
+                name: "Shoes",
+                description: "Comfortable and trendy shoes.",
+                price: "Price: Rs. 4000",
+                image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+            },
+            makeup: {
+                name: "Makeup",
+                description: "Beauty and makeup products.",
+                price: "Price: Rs. 2000",
+                image: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=500"
+            },
+            fashion: {
+                name: "Fashion",
+                description: "Latest fashion collection.",
+                price: "Price: Rs. 5000",
+                image: "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500"
+            }
+        };
+
+        const selectedProduct =
+            new URLSearchParams(window.location.search).get("product");
+
+        const product = products[selectedProduct];
+
+        if (product) {
+            document.getElementById("product-name").textContent = product.name;
+            document.getElementById("product-description").textContent = product.description;
+            document.getElementById("product-price").textContent = product.price;
+            document.getElementById("product-image").src = product.image;
+        } else {
+            document.querySelector(".details").innerHTML =
+                "<h2>Product not found!</h2><a href='products.html'>Back to Products</a>";
+        }
+    </script>
+
+</body>
+</html>
